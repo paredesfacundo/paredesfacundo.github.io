@@ -1,0 +1,28 @@
+.banderilla {
+    background-color: rgb(22, 22, 22);
+}
+body {
+    background: black;
+    color: #4A0808;
+}
+h1 {
+    text-align: center;
+}
+img {
+    width: 1337px;
+}
+@media(max-width:1337px) {
+    img {
+        width: 1000px;
+    }
+}
+@media(max-width:999px) {
+    img {
+        width: 900px;
+    }
+}
+@media(max-width:815px) {
+    img {
+        width: 720px;
+    }
+}
